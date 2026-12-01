@@ -970,3 +970,21 @@ a.midia:hover { transform: translateY(-3px); }
 .v5news--b2b .vbtn--light { color: #000a41; }
 /* botões dos projetos: "Sou operador de food service" é longo, então um embaixo do outro */
 .pjcard__btns { grid-template-columns: 1fr; }
+
+/* V5: o título manda, a news acompanha (box claro, menor que o h1) */
+.v5top h1 { font-size: clamp(2rem, 4.4vw, 3.2rem); line-height: 1.04; text-wrap: balance; }
+.v5top--b2b h1 { font-size: clamp(1.9rem, 3.5vw, 2.6rem); line-height: 1.08; }
+.v5top p { font-size: 1.02rem; }
+.v5news { background: var(--creme); color: var(--tinta); border: 1px solid var(--areia); padding: 16px 18px; }
+.v5news small { color: var(--vermelho); font-size: .66rem; }
+.v5news h3 { font-size: 1.02rem; letter-spacing: -.01em; }
+.v5top .v5news p { color: var(--cinza); font-size: .84rem; margin: 2px 0 10px; }
+.v5news .news-form input { border: 1px solid var(--areia); background: #fff; padding: 10px 14px; font-size: .9rem; }
+.v5news .news-form input:focus { outline: 3px solid rgba(204, 1, 36, .16); }
+.v5news .vbtn--light { background: var(--tinta); color: #fff; padding: 10px 18px; font-size: .88rem; }
+.v5news--b2b { background: #f1f3f9; border-color: #dce0ee; }
+.v5news--b2b small { color: #12256e; }
+.v5top .v5news--b2b p { color: #4f5672; }
+.v5news--b2b .news-form input { border-color: #dce0ee; }
+.v5news--b2b .news-form input:focus { outline-color: rgba(0, 10, 65, .18); }
+.v5news--b2b .vbtn--light { background: #000a41; color: #fff; }
