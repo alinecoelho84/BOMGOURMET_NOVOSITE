@@ -961,11 +961,9 @@ a.midia:hover { transform: translateY(-3px); }
 .pjcard__btns { grid-template-columns: 1fr; }
 
 .v5top h1 { font-size: clamp(2rem, 4.4vw, 3.2rem); line-height: 1.04; text-wrap: balance; }
-.v5top--b2b h1 { font-size: clamp(1.9rem, 3.5vw, 2.6rem); line-height: 1.08; }
 .v5top p { font-size: 1.02rem; }
 
 /* V5: topo só com o texto; a news vira uma faixa fina e colorida entre o destaque e as matérias */
-.v5top h1 { max-width: 920px; }
 .v5top .trocar { margin-top: 16px; }
 .newsbar-wrap { padding: 14px 0 0; }
 .newsbar-wrap--b2b { padding: 0 0 56px; margin-top: -24px; }
@@ -982,3 +980,17 @@ a.midia:hover { transform: translateY(-3px); }
 .newsbar--b2b .newsbar__txt span { color: #d5daef; }
 .newsbar--b2b .vbtn--light { color: #000a41; }
 @media (max-width: 640px) { .newsbar { padding: 16px 18px; } .newsbar__form { flex-wrap: wrap; } .newsbar-wrap--b2b { padding-bottom: 44px; } }
+
+/* V5: título esticado na largura toda; texto à esquerda e a troca de página à direita, embaixo */
+.v5top h1 { font-size: clamp(2rem, calc(4.7vw - 2px), 3.45rem); line-height: 1.04; letter-spacing: -.035em; margin: 12px 0 14px; }
+.v5top__lado .trocar { margin-top: 16px; }
+@media (min-width: 900px) {
+  .v5top__grid > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 56px; align-items: end; }
+  .v5top .vchip { grid-column: 1 / -1; justify-self: start; }
+  .v5top h1 { grid-column: 1 / -1; }
+  .v5top p, .v5top .vhero2__ctas { grid-column: 1; }
+  .v5top p { max-width: 640px; }
+  .v5top__lado { grid-column: 2; grid-row: 3 / span 2; align-self: end; display: flex; flex-direction: column; align-items: flex-end; }
+  .v5top__lado .trocar { margin-top: 0; }
+}
+.v5top--b2b h1 { font-size: clamp(2rem, calc(4.4vw - 2px), 3.25rem); }
