@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Para o food service · Bom Gourmet</title>
   <meta name="robots" content="noindex" />
-  <link rel="stylesheet" href="css/versoes.css?v=39" />
+  <link rel="stylesheet" href="css/versoes.css?v=40" />
   <!-- Microsoft Clarity: medição do teste das versões -->
   <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -33,7 +33,7 @@
   </header>
 
   <main>
-    <!-- 1. Topo curto, no mesmo formato da home do público: texto à esquerda, news de negócios à direita -->
+    <!-- 1. Topo curto, no mesmo formato da home do público: texto à esquerda -->
     <section class="v5top v5top--b2b" id="topo">
       <div class="container v5top__grid">
         <div>
@@ -43,17 +43,6 @@
           <div class="vhero2__ctas">
             <a class="vbtn vbtn--red" href="#projetos">Ver os projetos</a>
             <a class="vbtn vbtn--ghost" href="#contato">Fale com a gente</a>
-          </div>
-        </div>
-        <div>
-          <div class="v5news v5news--b2b">
-            <small>News de negócios · grátis, toda terça</small>
-            <h3>A mise en place do seu negócio</h3>
-            <p>Tendências, gestão, quem abriu e quem fechou, e o que está mudando no setor. Cinco minutos de leitura antes do serviço começar.</p>
-            <form class="news-form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Pronto, você está na lista!';">
-              <input type="email" placeholder="Seu e-mail de trabalho" aria-label="Seu e-mail de trabalho" required />
-              <button type="submit" class="vbtn vbtn--light">Quero assinar</button>
-            </form>
           </div>
           <div class="trocar">
             <a class="frente" href="index.html" data-trocar-b2c>Para você: <b>quero viver a cidade →</b></a>
@@ -82,6 +71,23 @@
         </div>
         <div class="pjgrid" data-pjgrid></div>
         <div class="pjvazio" data-pjvazio hidden>Ainda não temos projetos neste estado. <a href="#contato" style="color:var(--vermelho);font-weight:700">Quer ser avisado quando chegarmos?</a></div>
+      </div>
+    </section>
+
+    <!-- 3b. News de negócios: faixa fina entre os projetos e as matérias -->
+    <section class="newsbar-wrap newsbar-wrap--b2b">
+      <div class="container">
+        <div class="newsbar newsbar--b2b">
+          <div class="newsbar__txt">
+            <small>News de negócios · grátis, toda terça</small>
+            <b>A mise en place do seu negócio</b>
+            <span>Tendências, gestão, quem abriu e quem fechou. Cinco minutos de leitura antes do serviço começar.</span>
+          </div>
+          <form class="news-form newsbar__form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Pronto, você está na lista!';">
+            <input type="email" placeholder="Seu e-mail de trabalho" aria-label="Seu e-mail de trabalho" required />
+            <button type="submit" class="vbtn vbtn--light">Quero assinar</button>
+          </form>
+        </div>
       </div>
     </section>
 

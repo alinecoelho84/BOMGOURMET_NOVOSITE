@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bom Gourmet</title>
   <meta name="robots" content="noindex" />
-  <link rel="stylesheet" href="css/versoes.css?v=39" />
+  <link rel="stylesheet" href="css/versoes.css?v=40" />
   <!-- Microsoft Clarity: medição do teste das versões -->
   <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -70,17 +70,6 @@
           <span class="vchip">Bom Gourmet · 33 anos no Sul</span>
           <h1>Fome de <em>viver a cidade</em>? A gente sabe onde ir.</h1>
           <p>Do pão quentinho da manhã ao drink de sexta à noite, a gente garimpa o que tem de mais gostoso por aqui. A casa que acabou de abrir, o prato que vale a fila e os festivais que deixam a cidade inteira com água na boca.</p>
-        </div>
-        <div>
-          <div class="v5news">
-            <small>Grátis, uma vez por semana</small>
-            <h3>Assine a nossa news</h3>
-            <p>As casas que abriram, onde comer bem no fim de semana e os menus do Festival antes de todo mundo.</p>
-            <form class="news-form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Pronto, você está na lista!';">
-              <input type="email" placeholder="Seu melhor e-mail" aria-label="Seu e-mail" required />
-              <button type="submit" class="vbtn vbtn--light">Quero receber</button>
-            </form>
-          </div>
           <div class="trocar">
             <a class="frente frente--b2b" href="food-service.html">Para o food service: <b>quero fazer parte →</b></a>
           </div>
@@ -99,6 +88,23 @@
       </div>
     </section>
 
+
+    <!-- 3. Assine a nossa news: faixa fina entre o destaque e as matérias -->
+    <section class="newsbar-wrap">
+      <div class="container">
+        <div class="newsbar">
+          <div class="newsbar__txt">
+            <small>Grátis, uma vez por semana</small>
+            <b>Assine a nossa news</b>
+            <span>As casas que abriram, onde comer bem no fim de semana e os menus do Festival antes de todo mundo.</span>
+          </div>
+          <form class="news-form newsbar__form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Pronto, você está na lista!';">
+            <input type="email" placeholder="Seu melhor e-mail" aria-label="Seu e-mail" required />
+            <button type="submit" class="vbtn vbtn--light">Quero receber</button>
+          </form>
+        </div>
+      </div>
+    </section>
 
     <!-- 3. Notícias da redação: só viver a cidade, com filtro por programa e por estado -->
     <section class="vsec" id="noticias" style="padding:40px 0">
